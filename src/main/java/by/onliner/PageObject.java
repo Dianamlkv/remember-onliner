@@ -24,6 +24,10 @@ public class PageObject {
         driver.get(URL);
     }
 
+    public void closePage() {
+        driver.quit();
+    }
+
     public String getCopyrightText() {
         return driver.findElement(By.xpath(COPYRIGHT_TEXT)).getText();
     }
